@@ -1,0 +1,43 @@
+
+.notifications-page {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+.notifications-page h2 {
+  color: #245c35;
+  margin-bottom: 20px;
+}
+
+.notification-card {
+  padding: 18px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.notification-card.unread {
+  background: #eef8ee;
+  border-left: 5px solid #2e8b45;
+}
+
+.notification-card h3 {
+  margin: 0 0 10px;
+  color: #245c35;
+}
+
+.notification-card p {
+  color: #555;
+}
+
+.notification-card button {
+  background: #287a3e;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}

@@ -1,0 +1,68 @@
+
+.transport-page {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+.transport-page h2 {
+  color: #245c35;
+}
+
+.transport-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+}
+
+.transport-form label {
+  font-weight: bold;
+  color: #333;
+}
+
+.transport-form input,
+.transport-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.transport-form button,
+.load-transport-btn {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #287a3e;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.transport-form button:disabled,
+.load-transport-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.transport-message {
+  margin: 15px 0;
+  color: #287a3e;
+}
+
+.load-transport-btn {
+  margin-top: 20px;
+}
+
+.transport-card {
+  padding: 18px;
+  margin-top: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #eef8ee;
+}
