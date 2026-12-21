@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import apiRequest from "../services/api";
 import "./Transport.css";
 
@@ -12,6 +12,7 @@ function Transport() {
     vehicleType: "Truck",
     transportDate: "",
   });
+
 
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
@@ -71,6 +72,11 @@ function Transport() {
       setLoading(false);
     }
   };
+  useEffect(() => {
+    loadTransports();
+  }, []);
+
+
 
   return (
     <div className="transport-page">

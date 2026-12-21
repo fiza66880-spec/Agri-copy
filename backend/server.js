@@ -10,10 +10,14 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: "http://localhost:5173"
+  origin: [
+    "http://localhost:5173",
+    "http://localhost:5174"
+  ]
 }));
 
-app.use(express.json());
+
+app.use(express.json({ limit: "10mb" }));
 
 // Database
 connectDB();
@@ -31,11 +35,15 @@ app.use("/api/products", require("./routes/productRoutes"));
 const notificationRoutes = require("./routes/notificationRoutes");
 const messageRoutes = require("./routes/messageRoutes");
 const transportRoutes = require("./routes/transportRoutes");
+const orderRoutes = require("./routes/orderRoutes");
+
+
+
 
 app.use("/api/notifications", notificationRoutes);
 app.use("/api/messages", messageRoutes);
 app.use("/api/transport", transportRoutes);
-
+app.use("/api/orders", orderRoutes);
 
 
 
